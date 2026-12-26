@@ -12,6 +12,8 @@ const registerUser = async (req, res) => {
       accessibilityPreference
     } = req.body;
 
+    console.log("Email received:", email);
+
     if (!name || !email || !password) {
       return res.status(400).json({
         message: "Please fill all required fields"
