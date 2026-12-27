@@ -66,7 +66,7 @@ const registerUser = async (req, res) => {
   } catch (error) {
     if (error.code === 11000) {
       return res.status(409).json({
-        message: "Email already registered"
+        message: "Email already Registered"
       });
     }
 
